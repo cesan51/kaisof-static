@@ -1,1786 +1,393 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Kaisof | Desarrollo web profesional en Colombia con Laravel, PHP y tecnologías modernas. Creamos software a medida para startups y empresas. ✅ Cotiza tu proyecto hoy.">
-    <meta name="author" content="Kaisof">
-    <meta name="keywords" content="desarrollo web, Laravel, PHP, programación, diseño web, software a medida, datos, aplicaciones móviles, SEO">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Kaisof - Desarrollo Web Profesional">
-    <meta property="og:description" content="Soluciones web a medida con Laravel y tecnologías modernas. Transforma tu negocio con una plataforma digital eficiente.">
-    <meta property="og:image" content="assets/img/icons/kaizen.webp">
-    <meta property="og:url" content="https://kaisof.com">
-    <meta property="og:type" content="website">
-
-    <!-- Twitter Cards -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Kaisof - Desarrollo Web Profesional">
-    <meta name="twitter:description" content="Soluciones web a medida con Laravel y tecnologías modernas.">
-    <meta name="twitter:image" content="assets/img/icons/kaizen.webp">
-
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://kaisof.com/">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="assets/img/icons/kaizen.ico">
-    <link rel="apple-touch-icon" href="assets/img/icons/kaizen.webp">
-    <meta name="theme-color" content="#1A73E8">
-
-    <!-- Precarga de recursos críticos -->
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-    <link rel="preload" href="assets/css/style.css" as="style">
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" as="style" crossorigin>
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" as="style" crossorigin>
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
-
-    <!-- Hojas de estilo -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet" crossorigin>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" crossorigin>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="assets/css/style.css">
-
-    <!-- Schema Markup -->
-    <script type="application/ld+json">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kaisof diseña y desarrolla software a medida para empresas: soluciones web, móviles y de escritorio que responden a las necesidades de cada negocio.">
+  <meta name="author" content="Kaisof">
+  <meta name="theme-color" content="#101b2c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kaisof | Software pensado para tu negocio">
+  <meta property="og:description" content="Soluciones de software a medida para web, móvil y escritorio.">
+  <meta property="og:url" content="https://kaisof.com/">
+  <meta property="og:image" content="https://kaisof.com/assets/img/icons/icon.webp">
+  <link rel="canonical" href="https://kaisof.com/">
+  <link rel="icon" href="assets/img/icons/icon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/img/icons/icon.webp">
+  <link rel="preload" href="assets/css/style.css" as="style">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+  <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Organization",
       "name": "Kaisof",
-      "url": "https://kaisof.com",
-      "logo": "https://kaisof.com/assets/img/icons/kaizen.webp",
+      "url": "https://kaisof.com/",
+      "logo": "https://kaisof.com/assets/img/icons/icon.webp",
       "sameAs": [
         "https://www.linkedin.com/in/antonio-g%C3%B3mez-31b970174",
         "https://github.com/cesan51"
       ]
     }
-    </script>
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YRRRBT2Z7S"></script>
-    <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-YRRRBT2Z7S');
-    </script>
-
-    <title>Kaisof</title>
+  </script>
+  <title>Kaisof | Software pensado para tu negocio</title>
 </head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
 
-<body id="page-top">
-    
-    <!-- Navbar -->
-<nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm" aria-label="Navegación principal">
-    <div class="container">
-        <!-- Logo -->
-        <a class="navbar-brand" href="index.html" aria-label="Ir al inicio">
-            <img src="assets/img/icons/kaizen_name.webp" 
-                 alt="Kaizen - Desarrollo Web Full Stack" 
-                 class="navbar-img"
-                 width="180" 
-                 height="40"
-                 loading="lazy">
-        </a>
-
-        <!-- Botón de menú -->
-        <button class="navbar-toggler" 
-                type="button" 
-                data-bs-toggle="collapse" 
-                data-bs-target="#mainNavbar"
-                aria-controls="mainNavbar" 
-                aria-expanded="false" 
-                aria-label="Mostrar menú">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <!-- Menú principal -->
-        <div class="collapse navbar-collapse" id="mainNavbar">
-            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                <li class="nav-item">
-                    <a class="nav-link active" 
-                       aria-current="page" 
-                       href="index.html#hero"
-                       onclick="closeNavbar()">Inicio</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" 
-                       href="index.html#about"
-                       onclick="closeNavbar()">Acerca</a>
-                </li>
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" 
-                       href="index.html#services" 
-                       id="servicesDropdown"
-                       role="button" 
-                       data-bs-toggle="dropdown" 
-                       aria-expanded="false"
-                       onclick="">Servicios</a>
-                    <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
-                        <li><a class="dropdown-item" href="index.html#services" onclick="closeNavbar()">Desarrollo Web</a></li>
-                        <li><a class="dropdown-item" href="index.html#services" onclick="closeNavbar()">Aplicaciones Móviles</a></li>
-                        <li><a class="dropdown-item" href="index.html#services" onclick="closeNavbar()">SEO y Marketing</a></li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li><a class="dropdown-item" href="index.html#services" onclick="closeNavbar()">Ver todos</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" 
-                       href="index.html#projects"
-                       onclick="closeNavbar()">Portafolio</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" 
-                       href="index.html#team"
-                       onclick="closeNavbar()">Equipo</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" 
-                       href="index.html#contact"
-                       onclick="closeNavbar()">Contacto</a>
-                </li>
-                <li class="nav-item ms-lg-3">
-                    <a class="btn btn-primary rounded-pill px-3" 
-                       href="index.html#contact-form"
-                       onclick="closeNavbar()">Cotizar Proyecto</a>
-                </li>
-            </ul>
-        </div>
-    </div>
-</nav>
-
-<!-- Script navbar-->
-<script>
-    function closeNavbar() {
-        const navbarCollapse = document.getElementById('mainNavbar');
-        if (navbarCollapse.classList.contains('show')) {
-            const bsCollapse = new bootstrap.Collapse(navbarCollapse, {
-                toggle: false
-            });
-            bsCollapse.hide();
-        }
-    }
-</script>
-    <!-- Contenido dinámico -->
-    
-<!-- Hero Section -->
-<section id="hero" class="hero" aria-labelledby="heroHeading heroSubheading">
-    <div class="container">
-        <div class="hero-content text-center">
-            <!-- Encabezado principal -->
-            <h1 class="hero-heading display-3 fw-bold text-uppercase mb-4 animate__animated animate__fadeInDown" id="heroHeading">
-                <span class="d-block">Convertimos</span>
-                <span class="d-block text-primary">ideas en realidad</span>
-            </h1>
-            
-            <!-- Subtítulo -->
-            <p class="hero-subtitle lead fs-3 mb-5 animate__animated animate__fadeIn animate__delay-1s" id="heroSubheading">
-                Soluciones digitales a medida para <span class="text-warning fw-bold">PYMEs</span> y emprendedores
-            </p>
-            
-            <!-- CTA Principal -->
-            <div class="d-flex flex-wrap justify-content-center gap-3 animate__animated animate__fadeInUp animate__delay-2s">
-                <a href="index.html#contact" class="btn btn-primary btn-lg px-4 py-3 rounded-pill fw-bold">
-                    <i class="bi bi-chat-left-text me-2"></i> Cotizar proyecto
-                </a>
-                <a href="index.html#projects" class="btn btn-outline-light btn-lg px-4 py-3 rounded-pill fw-bold">
-                    <i class="bi bi-collection-play me-2"></i> Ver portafolio
-                </a>
-            </div>
-            
-            <!-- Indicador de scroll -->
-            <div class="scroll-down animate__animated animate__fadeIn animate__delay-3s">
-                <a href="index.html#about" class="text-white" aria-label="Desplazarse hacia abajo">
-                    <i class="bi bi-chevron-down fs-4"></i>
-                </a>
-            </div>
-        </div>
-    </div>
-    
-    <div id="particles-js" class="position-absolute top-0 start-0 w-100 h-100"></div>
-</section>
-
-<!-- CSS -->
-<style>
-    .hero {
-        position: relative;
-        height: 100vh;
-        min-height: 700px;
-        background: linear-gradient(135deg, rgba(0, 0, 0, 0.85) 0%, rgba(26, 115, 232, 0.75) 100%);
-        display: flex;
-        align-items: center;
-        color: white;
-        overflow: hidden;
-    }
-    
-    .hero-heading {
-        line-height: 1.2;
-        text-shadow: 0 2px 8px rgba(0,0,0,0.3);
-    }
-    
-    .hero-subtitle {
-        max-width: 700px;
-        margin-left: auto;
-        margin-right: auto;
-        opacity: 0.9;
-    }
-    
-    .scroll-down {
-        position: absolute;
-        bottom: 30px;
-        left: 50%;
-        transform: translateX(-50%);
-        animation: bounce 2s infinite;
-    }
-    
-    @keyframes bounce {
-        0%, 20%, 50%, 80%, 100% {transform: translateY(0) translateX(-50%);}
-        40% {transform: translateY(-20px) translateX(-50%);}
-        60% {transform: translateY(-10px) translateX(-50%);}
-    }
-    
-    /* Responsive */
-    @media (max-width: 768px) {
-        .hero {
-            min-height: 600px;
-            text-align: center;
-        }
-        
-        .hero-heading {
-            font-size: 2.5rem;
-        }
-        
-        .hero-subtitle {
-            font-size: 1.25rem;
-        }
-        
-        .hero-buttons .btn {
-            display: block;
-            width: 100%;
-            margin-bottom: 1rem;
-        }
-    }
-</style>
-
-<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-<script>
-    // Particulas
-    document.addEventListener('DOMContentLoaded', function() {
-        if(document.getElementById('particles-js')) {
-            particlesJS('particles-js', {
-                particles: {
-                    number: { value: 80, density: { enable: true, value_area: 800 } },
-                    color: { value: "#ffffff" },
-                    shape: { type: "circle" },
-                    opacity: { value: 0.5, random: true },
-                    size: { value: 3, random: true },
-                    line_linked: { enable: true, distance: 150, color: "#ffffff", opacity: 0.3, width: 1 },
-                    move: { enable: true, speed: 3, direction: "none", random: true, straight: false, out_mode: "out" }
-                },
-                interactivity: {
-                    detect_on: "canvas",
-                    events: {
-                        onhover: { enable: true, mode: "repulse" },
-                        onclick: { enable: true, mode: "push" }
-                    }
-                }
-            });
-        }
-        
-        const heroHeading = document.getElementById('heroHeading');
-        if(heroHeading) {
-        }
-    });
-</script>
-
-<!-- ======= Sobre KAISOF ======= -->
-<section id="about" class="about-section bg-light">
-  <div class="container">
-    <div class="row g-5 align-items-center">
-      <!-- Columna de imagen -->
-      <div class="col-lg-6" data-aos="fade-right">
-        <div class="about-image position-relative">
-          <img src="https://img.freepik.com/vector-gratis/ilustracion-concepto-desarrollo-aplicaciones_114360-5425.jpg" alt="Equipo KAISOF trabajando" class="img-fluid rounded-3 shadow">
-          <div class="experience-badge bg-primary text-white rounded-pill shadow-lg p-3">
-            <div class="h2 mb-0">1+</div>
-            <div class="small">Años de experiencia</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Columna de contenido -->
-      <div class="col-lg-6" data-aos="fade-right" data-aos-delay="100">
-        <div class="section-header mb-4">
-          <span class="text-primary fw-bold">SOBRE NOSOTROS</span>
-          <h2 class="display-5 fw-bold mb-3">Más que desarrolladores, <span class="text-primary">somos aliados estratégicos</span></h2>
-          <div class="divider divider-primary"></div>
-        </div>
-
-        <p class="lead mb-4">
-          En <strong class="text-primary">KAISOF</strong> convertimos desafíos digitales en <strong>ventajas competitivas</strong>. Somos especialistas en crear soluciones tecnológicas que <strong>aumentan ingresos, optimizan procesos y fortalecen marcas</strong>.
-        </p>
-
-        <!-- Lista de servicios -->
-        <div class="row g-3 mb-4">
-          <div class="col-md-6">
-            <div class="d-flex">
-              <div class="me-3 text-primary">
-                <i class="fas fa-rocket fa-2x"></i>
-              </div>
-              <div>
-                <h5 class="fw-bold">Lanzamiento rápido</h5>
-                <p class="small text-muted mb-0">MVP en 4 semanas con metodologías ágiles</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-6">
-            <div class="d-flex">
-              <div class="me-3 text-primary">
-                <i class="fas fa-shield-alt fa-2x"></i>
-              </div>
-              <div>
-                <h5 class="fw-bold">Seguridad garantizada</h5>
-                <p class="small text-muted mb-0">Protegemos tus datos y los de tus clientes</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-6">
-            <div class="d-flex">
-              <div class="me-3 text-primary">
-                <i class="fas fa-chart-line fa-2x"></i>
-              </div>
-              <div>
-                <h5 class="fw-bold">Enfoque en resultados</h5>
-                <p class="small text-muted mb-0">Métricas claras de rendimiento y ROI</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-6">
-            <div class="d-flex">
-              <div class="me-3 text-primary">
-                <i class="fas fa-cogs fa-2x"></i>
-              </div>
-              <div>
-                <h5 class="fw-bold">Tecnología moderna</h5>
-                <p class="small text-muted mb-0">Stack actualizado para máxima eficiencia</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Tecnologías -->
-        <div class="mb-4">
-          <h5 class="fw-bold mb-3">Tecnologías que dominamos:</h5>
-          <div class="tech-badges">
-            <span class="badge bg-primary bg-opacity-10 text-primary me-2 mb-2">Laravel</span>
-            <span class="badge bg-primary bg-opacity-10 text-primary me-2 mb-2">Livewire</span>
-            <span class="badge bg-primary bg-opacity-10 text-primary me-2 mb-2">React</span>
-            <span class="badge bg-primary bg-opacity-10 text-primary me-2 mb-2">PHP</span>
-            <span class="badge bg-primary bg-opacity-10 text-primary me-2 mb-2">MySQL</span>
-            <span class="badge bg-primary bg-opacity-10 text-primary me-2 mb-2">Docker</span>
-          </div>
-        </div>
-
-        <!-- CTA -->
-        <div class="d-flex flex-wrap gap-3">
-          <a href="index.html#contact" class="btn btn-primary px-4 py-3 rounded-pill fw-bold">
-            <i class="fas fa-paper-plane me-2"></i> Hablar con un experto
-          </a>
-          <a href="index.html#projects" class="btn btn-outline-primary px-4 py-3 rounded-pill fw-bold">
-            <i class="fas fa-eye me-2"></i> Ver nuestros casos
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CSS -->
-<style>
-  .about-section {
-    padding: 6rem 0;
-    position: relative;
-  }
-  
-  .about-image {
-    position: relative;
-  }
-  
-  .experience-badge {
-    position: absolute;
-    bottom: -1.5rem;
-    right: -1.5rem;
-    width: 120px;
-    height: 120px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-  }
-  
-  .divider {
-    height: 4px;
-    width: 80px;
-    background: #1A73E8;
-    margin: 1.5rem 0;
-  }
-  
-  .tech-badges .badge {
-    font-size: 0.85rem;
-    padding: 0.5rem 0.75rem;
-    border-radius: 0.25rem;
-  }
-  
-  @media (max-width: 768px) {
-    .about-section {
-      padding: 3rem 0;
-    }
-    
-    .experience-badge {
-      width: 90px;
-      height: 90px;
-      right: 0;
-    }
-  }
-</style><!-- Services Section -->
-<section id="services" class="services-section py-6">
-  <div class="container">
-    <div class="section-header text-center mb-5">
-      <span class="text-primary fw-bold d-block mb-2">NUESTROS SERVICIOS</span>
-      <h2 class="display-5 fw-bold mb-3">Soluciones tecnológicas <span class="text-primary">a medida</span></h2>
-      <p class="lead text-muted mx-auto" style="max-width: 700px;">
-        Desarrollamos herramientas digitales que resuelven problemas reales y generan valor para tu negocio
-      </p>
-    </div>
-
-    <div class="row g-4">
-      <!-- Servicio 1 - Desarrollo Web -->
-      <div class="col-lg-4 col-md-6">
-        <div class="service-card card h-100 border-0 shadow-sm hover-lift">
-          <div class="card-body p-4 text-center">
-            <div class="icon-box bg-primary bg-opacity-10 text-primary mb-4">
-              <i class="fas fa-laptop-code fa-2x"></i>
-            </div>
-            <h3 class="h4 mb-3">Desarrollo Web</h3>
-            <p class="text-muted mb-4">
-              Sitios web corporativos, tiendas online y aplicaciones web personalizadas con tecnologías modernas.
-            </p>
-            <ul class="list-unstyled text-start text-muted small mb-4">
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Landing pages de alto impacto</li>
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> CMS personalizados</li>
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Integración con APIs</li>
-            </ul>
-            <a href="index.html#contact" class="btn btn-sm btn-outline-primary stretched-link">Saber más</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Servicio 2 - Apps Móviles -->
-      <div class="col-lg-4 col-md-6">
-        <div class="service-card card h-100 border-0 shadow-sm hover-lift">
-          <div class="card-body p-4 text-center">
-            <div class="icon-box bg-primary bg-opacity-10 text-primary mb-4">
-              <i class="fas fa-mobile fa-2x"></i>
-            </div>
-            <h3 class="h4 mb-3">Aplicaciones Móviles</h3>
-            <p class="text-muted mb-4">
-              Apps nativas e híbridas para iOS y Android con Flutter, optimizadas para rendimiento.
-            </p>
-            <ul class="list-unstyled text-start text-muted small mb-4">
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Diseño UI/UX adaptativo</li>
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Integración con backend</li>
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Publicación en stores</li>
-            </ul>
-            <a href="index.html#contact" class="btn btn-sm btn-outline-primary stretched-link">Saber más</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Servicio 3 - DevOps -->
-      <div class="col-lg-4 col-md-6">
-        <div class="service-card card h-100 border-0 shadow-sm hover-lift">
-          <div class="card-body p-4 text-center">
-            <div class="icon-box bg-primary bg-opacity-10 text-primary mb-4">
-              <i class="fas fa-server fa-2x"></i>
-            </div>
-            <h3 class="h4 mb-3">Infraestructura & DevOps</h3>
-            <p class="text-muted mb-4">
-              Soluciones de hosting, despliegue continuo y automatización para máxima disponibilidad.
-            </p>
-            <ul class="list-unstyled text-start text-muted small mb-4">
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Configuración de servidores</li>
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Docker</li>
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Monitoreo 24/7</li>
-            </ul>
-            <a href="index.html#contact" class="btn btn-sm btn-outline-primary stretched-link">Saber más</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Servicio 4 - Bases de Datos -->
-      <div class="col-lg-4 col-md-6">
-        <div class="service-card card h-100 border-0 shadow-sm hover-lift">
-          <div class="card-body p-4 text-center">
-            <div class="icon-box bg-primary bg-opacity-10 text-primary mb-4">
-              <i class="fas fa-database fa-2x"></i>
-            </div>
-            <h3 class="h4 mb-3">Bases de Datos</h3>
-            <p class="text-muted mb-4">
-              Diseño, optimización y administración de bases de datos SQL y NoSQL para alto rendimiento.
-            </p>
-            <ul class="list-unstyled text-start text-muted small mb-4">
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> MySQL/PostgreSQL</li>
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> MongoDB/Firebase</li>
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Migraciones seguras</li>
-            </ul>
-            <a href="index.html#contact" class="btn btn-sm btn-outline-primary stretched-link">Saber más</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Servicio 5 - Seguridad -->
-      <div class="col-lg-4 col-md-6">
-        <div class="service-card card h-100 border-0 shadow-sm hover-lift">
-          <div class="card-body p-4 text-center">
-            <div class="icon-box bg-primary bg-opacity-10 text-primary mb-4">
-              <i class="fas fa-shield fa-2x"></i>
-            </div>
-            <h3 class="h4 mb-3">Seguridad Web</h3>
-            <p class="text-muted mb-4">
-              Protección contra vulnerabilidades, auditorías de seguridad y cumplimiento de normativas.
-            </p>
-            <ul class="list-unstyled text-start text-muted small mb-4">
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Pentesting básico</li>
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Certificados SSL</li>
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Protección DDoS</li>
-            </ul>
-            <a href="index.html#contact" class="btn btn-sm btn-outline-primary stretched-link">Saber más</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Servicio 6 - Soporte -->
-      <div class="col-lg-4 col-md-6">
-        <div class="service-card card h-100 border-0 shadow-sm hover-lift">
-          <div class="card-body p-4 text-center">
-            <div class="icon-box bg-primary bg-opacity-10 text-primary mb-4">
-              <i class="fas fa-headset fa-2x"></i>
-            </div>
-            <h3 class="h4 mb-3">Soporte Continuo</h3>
-            <p class="text-muted mb-4">
-              Mantenimiento, actualizaciones y soporte técnico prioritario para tus aplicaciones.
-            </p>
-            <ul class="list-unstyled text-start text-muted small mb-4">
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Respuesta en 24h</li>
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Actualizaciones mensuales</li>
-              <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Backups automáticos</li>
-            </ul>
-            <a href="index.html#contact" class="btn btn-sm btn-outline-primary stretched-link">Saber más</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- CTA Final -->
-    <div class="text-center mt-5 pt-3">
-      <div class="d-inline-block bg-primary bg-opacity-10 px-4 py-2 rounded-pill mb-4">
-        <span class="text-primary small fw-bold"><i class="fas fa-lightbulb me-2"></i> ¿Necesitas algo diferente?</span>
-      </div>
-      <h3 class="h4 mb-4">Desarrollamos soluciones personalizadas para tus necesidades específicas</h3>
-      <a href="index.html#contact" class="btn btn-primary btn-lg px-4 rounded-pill">
-        <i class="fas fa-paper-plane me-2"></i> Hablar con un especialista
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Kaisof, inicio">
+        <img src="assets/img/icons/kaizen-dark.webp" alt="Kaisof" width="180" height="43">
       </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="sr-only">Abrir menú</span>
+        <span class="menu-toggle-lines" aria-hidden="true"></span>
+      </button>
+      <nav class="navigation" id="primary-navigation" aria-label="Navegación principal">
+        <a href="#soluciones">Soluciones</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#portafolio">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#servicios">Servicios</a>
+        <a class="nav-cta" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
-  </div><br><br>
-</section>
+  </header>
 
-<!-- CSS -->
-<style>
-  .services-section {
-    background-color: #f8fafc;
-    position: relative;
-  }
-  
-  .service-card {
-    transition: all 0.3s ease;
-    border-radius: 0.5rem;
-    overflow: hidden;
-  }
-  
-  .service-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.1) !important;
-  }
-  
-  .icon-box {
-    width: 70px;
-    height: 70px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    transition: all 0.3s ease;
-  }
-  
-  .service-card:hover .icon-box {
-    background-color: rgba(26, 115, 232, 0.2) !important;
-    transform: scale(1.1);
-  }
-  
-  .hover-lift:hover {
-    transform: translateY(-5px);
-  }
-  
-  @media (max-width: 768px) {
-    .services-section {
-      padding: 3rem 0;
-    }
-  }
-</style><!-- Projects Section -->
-<section id="projects" class="projects-section py-6 bg-light">
-  <div class="container">
-    <div class="section-header text-center mb-5">
-      <span class="text-primary fw-bold d-block mb-2">NUESTRO TRABAJO</span>
-      <h2 class="display-5 fw-bold mb-3">Proyectos <span class="text-primary">destacados</span></h2>
-      <p class="lead text-muted mx-auto" style="max-width: 700px;">
-        Soluciones reales que hemos desarrollado para clientes de diversos sectores
-      </p>
-    </div>
+  <main id="main">
+    <section class="hero section-dark" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span class="status-dot"></span> Desarrollo de software a medida</p>
+        <h1 id="hero-title">Software que se adapta<br> a <span class="text-accent">tu negocio.</span></h1>
+        <p class="hero-copy">Diseño y desarrollo soluciones digitales para resolver necesidades reales. Desde la idea hasta una herramienta lista para trabajar, en la plataforma que tenga sentido para ti.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contacto">Cuéntame tu proyecto <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="#soluciones">Explorar soluciones <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note">
+          <span class="hero-note-rule"></span>
+          <p>Web · Móvil · Escritorio · Sistemas empresariales</p>
+        </div>
+      </div>
+      <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
+      <span class="hero-index" aria-hidden="true">KS / 01</span>
+    </section>
 
-    <div class="row g-4">
-      <!-- Proyecto 1 -->
-      <div class="col-lg-4 col-md-6">
-        <div class="project-card card h-100 border-0 shadow-sm overflow-hidden hover-scale">
-          <div class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal1">
-            <div class="project-thumbnail">
-              <img src="assets/img/projects/Infinity.webp" alt="Infinity Software" class="img-fluid">
-              <div class="project-overlay">
-                <div class="project-overlay-content">
-                  <i class="fas fa-search-plus fa-3x text-white"></i>
-                  <h5 class="text-white mt-3">Ver detalles</h5>
-                </div>
-              </div>
-            </div>
+    <section class="intro section-pad" aria-labelledby="intro-title" data-reveal>
+      <div class="container intro-layout">
+        <p class="eyebrow eyebrow-dark">La tecnología es el medio</p>
+        <div>
+          <h2 class="statement" id="intro-title">Primero entiendo el reto.<br><span class="muted-text">Después construyo la solución.</span></h2>
+          <p class="intro-copy">Cada negocio trabaja de forma distinta. Por eso, antes de elegir herramientas, escucho cómo funciona tu operación y qué necesitas mejorar. El resultado es software útil, claro y pensado para integrarse a tu día a día.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="solutions section-pad section-soft" id="soluciones" aria-labelledby="solutions-title" data-reveal>
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark">Qué puedo desarrollar</p>
+            <h2 id="solutions-title">Una solución para cada desafío.</h2>
           </div>
-          <div class="card-body">
-            <div class="d-flex justify-content-between align-items-start mb-2">
-              <h3 class="h5 mb-0">Infinity Software</h3>
-              <span class="badge bg-primary bg-opacity-10 text-primary">PHP Full Stack</span>
+          <p>El alcance y la plataforma se definen según el problema, las personas que usarán el sistema y los objetivos del negocio.</p>
+        </div>
+        <div class="solution-grid">
+          <article class="solution-card">
+            <span class="card-number">01</span>
+            <div class="line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="4" y="5" width="24" height="18" rx="2"/><path d="M11 27h10M16 23v4M4 10h24"/></svg></div>
+            <h3>Aplicaciones web</h3>
+            <p>Plataformas administrativas, portales y herramientas de gestión accesibles desde cualquier navegador.</p>
+            <span class="card-detail">Sistemas · Portales · Gestión</span>
+          </article>
+          <article class="solution-card">
+            <span class="card-number">02</span>
+            <div class="line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="9" y="3" width="14" height="26" rx="3"/><path d="M13 7h6M14 25h4"/></svg></div>
+            <h3>Aplicaciones móviles</h3>
+            <p>Experiencias móviles para acercar servicios, facilitar el trabajo en campo y conectar con tus usuarios.</p>
+            <span class="card-detail">Android · Multiplataforma</span>
+          </article>
+          <article class="solution-card">
+            <span class="card-number">03</span>
+            <div class="line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="3" y="4" width="26" height="19" rx="2"/><path d="M11 28h10M16 23v5M7 9h18"/></svg></div>
+            <h3>Software de escritorio</h3>
+            <p>Herramientas especializadas para procesar información y apoyar operaciones en equipos de trabajo.</p>
+            <span class="card-detail">Herramientas · Procesamiento</span>
+          </article>
+          <article class="solution-card">
+            <span class="card-number">04</span>
+            <div class="line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="4" y="5" width="10" height="9" rx="2"/><rect x="18" y="18" width="10" height="9" rx="2"/><path d="M14 9h4a3 3 0 0 1 3 3v6M18 23h-4a3 3 0 0 1-3-3v-6"/></svg></div>
+            <h3>Integraciones y automatización</h3>
+            <p>Conexión entre sistemas y automatización de tareas repetitivas para reducir trabajo manual.</p>
+            <span class="card-detail">Integraciones · Flujos · Datos</span>
+          </article>
+          <article class="solution-card">
+            <span class="card-number">05</span>
+            <div class="line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 26V9l11-5 11 5v17H5Z"/><path d="M11 26v-8h10v8M10 11h2M20 11h2M16 11h.01"/></svg></div>
+            <h3>Sistemas empresariales</h3>
+            <p>Soluciones personalizadas para organizar información, optimizar procesos y respaldar decisiones.</p>
+            <span class="card-detail">Operaciones · Información · Reportes</span>
+          </article>
+          <article class="solution-card solution-card-cta">
+            <p class="eyebrow">¿Tienes otro reto?</p>
+            <h3>Hablemos de lo que necesitas.</h3>
+            <p>Cuéntame el contexto; juntos podemos definir el camino adecuado.</p>
+            <a class="text-link" href="#contacto">Iniciar conversación <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="approach section-pad section-dark" id="proceso" aria-labelledby="approach-title" data-reveal>
+      <div class="container approach-layout">
+        <div class="approach-heading">
+          <p class="eyebrow">Una forma de trabajo clara</p>
+          <h2 id="approach-title">De una necesidad<br>a una solución útil.</h2>
+          <p>Un proceso colaborativo, con decisiones visibles y foco en lo que aporta valor.</p>
+        </div>
+        <ol class="process-list">
+          <li><span class="process-number">01</span><div><h3>Entender</h3><p>Conversamos sobre tus objetivos, procesos actuales y las personas que usarán la solución.</p></div></li>
+          <li><span class="process-number">02</span><div><h3>Definir</h3><p>Acordamos alcance, prioridades y una propuesta técnica coherente con tus necesidades.</p></div></li>
+          <li><span class="process-number">03</span><div><h3>Construir</h3><p>Desarrollo de forma iterativa, compartiendo avances y validando el rumbo contigo.</p></div></li>
+          <li><span class="process-number">04</span><div><h3>Acompañar</h3><p>Preparo la entrega y puedo ayudarte con mejoras, mantenimiento y evolución del sistema.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="clients section-pad section-soft" id="clientes" aria-labelledby="clients-title" data-reveal>
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark">Colaboraciones</p>
+            <h2 id="clients-title">Organizaciones y equipos.</h2>
+          </div>
+          <p>Experiencia construida colaborando en plataformas y sistemas que atienden necesidades concretas.</p>
+        </div>
+        <div class="client-grid">
+          <article class="client-card">
+            <div class="client-logo-wrap">
+              <img class="client-logo" src="assets/img/projects/Infinity.webp" alt="Logo de Infinity Software" width="160" height="80" loading="lazy">
             </div>
-            <p class="text-muted small">Soporte y desarrollo de soluciones empresariales personalizadas</p>
-            <div class="d-flex justify-content-between align-items-center">
-              <a href="https://infinitysof.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary">
-                <i class="fas fa-external-link-alt me-2"></i>Visitar sitio
-              </a>
-              <div class="project-links">
-                <a href="index.html#" class="text-muted" data-bs-toggle="tooltip" title="Caso de estudio">
-                  <i class="fas fa-file-alt"></i>
-                </a>
-              </div>
+            <div class="client-card-copy">
+              <span class="client-label">Colaboración en software empresarial</span>
+              <h3>Infinity Software</h3>
+              <details class="expand-details">
+                <summary>Ver más sobre esta colaboración</summary>
+                <p>Desarrollo y soporte de soluciones empresariales a medida, incluyendo sistemas de gestión, módulos de datos, reportes e integraciones.</p>
+              </details>
+              <a class="client-link" href="https://infinitysof.com/" target="_blank" rel="noopener noreferrer">Visitar sitio <span aria-hidden="true">↗</span></a>
             </div>
+          </article>
+          <article class="client-card">
+            <div class="client-logo-wrap">
+              <img class="client-logo" src="assets/img/projects/postulaciones.webp" alt="Logo de Postulaciones Riofrío" width="160" height="80" loading="lazy">
+            </div>
+            <div class="client-card-copy">
+              <span class="client-label">Plataforma de servicios ciudadanos</span>
+              <h3>Postulaciones Riofrío</h3>
+              <details class="expand-details">
+                <summary>Ver más sobre esta colaboración</summary>
+                <p>Plataforma web para gestionar postulaciones a programas sociales, con información y procesos disponibles en línea.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience section-pad" id="portafolio" aria-labelledby="experience-title" data-reveal>
+      <div class="container">
+        <div class="section-heading experience-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark">Experiencia aplicada</p>
+            <h2 id="experience-title">Trabajo con problemas reales.</h2>
+          </div>
+          <p>Algunos sistemas y plataformas en los que he participado. Cada proyecto tiene su propio contexto y alcance.</p>
+        </div>
+        <article class="featured-product" aria-labelledby="csv-title">
+          <div class="product-copy">
+            <div class="product-status"><span class="status-dot"></span> Producto desarrollado · Disponible</div>
+            <p class="eyebrow eyebrow-dark">Aplicación de escritorio</p>
+            <h3 id="csv-title">Infinity CSV Converter</h3>
+            <p class="product-description">Convierte hojas de cálculo y archivos tabulares a CSV con control sobre las hojas, delimitadores y destino. Diseñado para procesar varios archivos desde una interfaz gráfica sencilla y preparar datos para otros sistemas.</p>
+            <ul class="product-features">
+              <li>XLSX, XLSM, XLS y ODS</li>
+              <li>Procesamiento de múltiples archivos y selección de hojas</li>
+              <li>Configuración de delimitador, separador decimal y carpeta de salida</li>
+              <li>Medidas para reducir riesgos al abrir CSV en hojas de cálculo</li>
+            </ul>
+            <div class="product-meta">
+              <div><span class="detail-label">Tecnologías</span><span class="product-value">Python · Flet</span></div>
+              <div><span class="detail-label">Disponible para</span><span class="product-value">Linux · Windows</span></div>
+            </div>
+            <details class="expand-details product-expand">
+              <summary>Conocer más del producto</summary>
+              <p>Permite reunir varios archivos en un flujo de trabajo, escoger las hojas que se procesan y ajustar el formato de salida. Está pensado para preparar datos tabulares para su uso en otros sistemas.</p>
+            </details>
+          </div>
+          <figure class="product-capture">
+            <img class="product-screenshot" src="assets/img/projects/infinity-csv-converter.webp" alt="Captura de Infinity CSV Converter mostrando la interfaz de la aplicación" width="1366" height="726" loading="lazy">
+            <figcaption>Interfaz de Infinity CSV Converter.</figcaption>
+          </figure>
+        </article>
+        <div class="project-grid">
+          <article class="project-card">
+            <a class="project-image" href="https://infinitysof.com/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Infinity Software (abre en una pestaña nueva)">
+              <img src="assets/img/projects/Infinity.webp" alt="Identidad visual de Infinity Software" width="640" height="400" loading="lazy">
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-meta"><span>Software empresarial</span><span>01 / 03</span></div>
+            <h3>Infinity Software</h3>
+            <p>Desarrollo y soporte de soluciones empresariales personalizadas.</p>
+            <details class="expand-details">
+              <summary>Ver detalles del proyecto</summary>
+              <p>Sistemas de gestión interna, módulos para administración de datos, reportes e integraciones con servicios de terceros.</p>
+            </details>
+          </article>
+          <article class="project-card">
+            <a class="project-image" href="https://infinitysof.com/bugalagrande/arsoft/" target="_blank" rel="noopener noreferrer" aria-label="Visitar ARSOFT (abre en una pestaña nueva)">
+              <img src="assets/img/projects/arsoft.webp" alt="Interfaz del sistema ARSOFT" width="640" height="400" loading="lazy">
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-meta"><span>Gestión de información</span><span>02 / 03</span></div>
+            <h3>ARSOFT</h3>
+            <p>Aplicación web para administrar información y apoyar procesos de gestión.</p>
+            <details class="expand-details">
+              <summary>Ver detalles del proyecto</summary>
+              <p>Incluye herramientas de administración, análisis y filtrado de datos, reportes y un panel de indicadores para apoyar el seguimiento de la información.</p>
+            </details>
+          </article>
+          <article class="project-card">
+            <a class="project-image" href="https://postulacionesriofrio.com/postulaciones/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Postulaciones Riofrío (abre en una pestaña nueva)">
+              <img src="assets/img/projects/postulaciones.webp" alt="Interfaz de Postulaciones Riofrío" width="640" height="400" loading="lazy">
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-meta"><span>Servicios ciudadanos</span><span>03 / 03</span></div>
+            <h3>Postulaciones Riofrío</h3>
+            <p>Plataforma digital para la gestión de postulaciones a programas sociales.</p>
+            <details class="expand-details">
+              <summary>Ver detalles del proyecto</summary>
+              <p>Una plataforma web para publicar y gestionar postulaciones a programas sociales de forma digital.</p>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="profile section-pad" id="sobre-mi" aria-labelledby="profile-title" data-reveal>
+      <div class="container profile-layout">
+        <figure class="profile-photo">
+          <img src="assets/img/team/antonio.webp" alt="Antonio Gómez" width="354" height="354" loading="lazy">
+        </figure>
+        <div class="profile-copy">
+          <p class="eyebrow eyebrow-dark">Un poco sobre mí</p>
+          <h2 id="profile-title">Hola, soy Antonio.</h2>
+          <p class="profile-role">Ingeniero de sistemas · Desarrollador de software</p>
+          <p>Me gusta entender cómo trabajan las personas y encontrar formas de hacer sus tareas más simples con tecnología. Disfruto resolver problemas, aprender y construir software que sea útil en la práctica.</p>
+          <p>He trabajado en sistemas empresariales, herramientas de escritorio y plataformas web. Me interesa el proceso completo: escuchar, explorar opciones, desarrollar y ver la solución en uso.</p>
+          <div class="profile-links profile-social">
+            <a href="https://github.com/cesan51" target="_blank" rel="noopener noreferrer">Ver mi GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/antonio-g%C3%B3mez-31b970174" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Proyecto 2 -->
-      <div class="col-lg-4 col-md-6">
-        <div class="project-card card h-100 border-0 shadow-sm overflow-hidden hover-scale">
-          <div class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal2">
-            <div class="project-thumbnail">
-              <img src="assets/img/projects/arsoft.webp" alt="ARSOFT" class="img-fluid">
-              <div class="project-overlay">
-                <div class="project-overlay-content">
-                  <i class="fas fa-search-plus fa-3x text-white"></i>
-                  <h5 class="text-white mt-3">Ver detalles</h5>
-                </div>
-              </div>
-            </div>
+    <section class="services section-pad section-soft" id="servicios" aria-labelledby="services-title" data-reveal>
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark">Acompañamiento tecnológico</p>
+            <h2 id="services-title">Lo que tu proyecto necesite.</h2>
           </div>
-          <div class="card-body">
-            <div class="d-flex justify-content-between align-items-start mb-2">
-              <h3 class="h5 mb-0">ARSOFT</h3>
-              <span class="badge bg-primary bg-opacity-10 text-primary">Sistema Financiero</span>
-            </div>
-            <p class="text-muted small">Administración de recursos financieros del régimen subsidiado</p>
-            <div class="d-flex justify-content-between align-items-center">
-              <a href="https://infinitysof.com/bugalagrande/arsoft/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary">
-                <i class="fas fa-external-link-alt me-2"></i>Visitar sitio
-              </a>
-              <div class="project-links">
-                <a href="index.html#" class="text-muted" data-bs-toggle="tooltip" title="Caso de estudio">
-                  <i class="fas fa-file-alt"></i>
-                </a>
-              </div>
-            </div>
-          </div>
+          <p>Desde aclarar una idea hasta poner en marcha una herramienta. Definimos juntos el alcance que mejor responde a tu situación.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-number">01</span>
+            <div class="line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="4" y="5" width="24" height="18" rx="2"/><path d="M11 27h10M16 23v4M4 10h24"/></svg></div>
+            <h3>Desarrollo de software</h3>
+            <p>Construcción de herramientas adaptadas a tus operaciones, usuarios y objetivos.</p>
+            <ul><li>Aplicaciones web, móviles y de escritorio</li><li>Sistemas administrativos y empresariales</li><li>Soluciones personalizadas e integraciones</li></ul>
+          </article>
+          <article class="service-card">
+            <span class="service-number">02</span>
+            <div class="line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><path d="M4 16h24M16 4a18 18 0 0 1 0 24M16 4a18 18 0 0 0 0 24"/></svg></div>
+            <h3>Presencia digital y alojamiento</h3>
+            <p>Orientación y acompañamiento para elegir y configurar servicios digitales.</p>
+            <ul><li>Asesoría para seleccionar hosting</li><li>Registro y gestión de dominios</li><li>Configuración de correo corporativo</li></ul>
+          </article>
+          <article class="service-card">
+            <span class="service-number">03</span>
+            <div class="line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m12 9-7 7 7 7M20 9l7 7-7 7M18 5l-4 22"/></svg></div>
+            <h3>Automatización con Python</h3>
+            <p>Menos tareas manuales y procesos de información más consistentes.</p>
+            <ul><li>Procesamiento de Excel y CSV</li><li>Transformación y consolidación de datos</li><li>Scripts y herramientas especializadas</li></ul>
+          </article>
+          <article class="service-card">
+            <span class="service-number">04</span>
+            <div class="line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 4 5 10v12l11 6 11-6V10L16 4Z"/><path d="m5 10 11 6 11-6M16 16v12M11 7l11 6"/></svg></div>
+            <h3>Asesorías tecnológicas</h3>
+            <p>Criterio técnico para tomar decisiones y avanzar con claridad.</p>
+            <ul><li>Evaluación de necesidades y procesos</li><li>Selección de tecnologías y arquitectura</li><li>Acompañamiento en proyectos de software</li></ul>
+          </article>
         </div>
       </div>
+    </section>
 
-      <!-- Proyecto 3 -->
-      <div class="col-lg-4 col-md-6">
-        <div class="project-card card h-100 border-0 shadow-sm overflow-hidden hover-scale">
-          <div class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal3">
-            <div class="project-thumbnail">
-              <img src="assets/img/projects/postulaciones.webp" alt="Postulaciones" class="img-fluid">
-              <div class="project-overlay">
-                <div class="project-overlay-content">
-                  <i class="fas fa-search-plus fa-3x text-white"></i>
-                  <h5 class="text-white mt-3">Ver detalles</h5>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="card-body">
-            <div class="d-flex justify-content-between align-items-start mb-2">
-              <h3 class="h5 mb-0">Postulaciones Riofrío</h3>
-              <span class="badge bg-primary bg-opacity-10 text-primary">Gobierno Digital</span>
-            </div>
-            <p class="text-muted small">Sistema de postulaciones a programas sociales gubernamentales</p>
-            <div class="d-flex justify-content-between align-items-center">
-              <a href="http://postulacionesriofrio.com/postulaciones/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary">
-                <i class="fas fa-external-link-alt me-2"></i>Visitar sitio
-              </a>
-              <div class="project-links">
-                <a href="index.html#" class="text-muted" data-bs-toggle="tooltip" title="Caso de estudio">
-                  <i class="fas fa-file-alt"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Texto descriptivo -->
-    <div class="project-description bg-white p-4 p-lg-5 rounded-3 shadow-sm mt-5">
-      <div class="row align-items-center">
-        <div class="col-lg-8">
-          <h3 class="h4 mb-3">Nuestra experiencia en acción</h3>
-          <p class="mb-0">
-            Hemos participado en diversos proyectos tecnológicos donde aplicamos nuestros conocimientos en desarrollo web, 
-            soporte técnico y mantenimiento de sistemas. Nuestro expertise abarca desde la creación de aplicaciones web 
-            dinámicas y escalables hasta la optimización de plataformas existentes para mejorar su rendimiento y usabilidad.
-          </p>
-        </div>
-        <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
-          <a href="index.html#contact" class="btn btn-primary px-4">
-            <i class="fas fa-paper-plane me-2"></i>¿Tienes un proyecto?
+    <section class="contact section-pad section-soft" id="contacto" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow eyebrow-dark">Contacto</p>
+          <h2 id="contact-title">Cuéntame qué te gustaría mejorar.</h2>
+          <p>Una conversación inicial nos ayudará a entender tu necesidad y explorar cómo abordarla.</p>
+          <a class="button button-primary" data-whatsapp href="#contacto" target="_blank" rel="noopener noreferrer">
+            <svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.83 11.83 0 0 0 12.1 0C5.55 0 .22 5.33.22 11.88c0 2.1.55 4.15 1.6 5.96L.12 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.23-6.15-3.47-8.44ZM12.1 21.78h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.92-9.92a9.85 9.85 0 0 1 7.02 2.91 9.86 9.86 0 0 1 2.9 7.02c0 5.47-4.45 9.92-9.93 9.92Zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.96 1.17-.18.2-.35.22-.65.07-.3-.15-1.26-.47-2.4-1.48-.89-.79-1.49-1.77-1.67-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.68-1.64-.93-2.24-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.53.07-.81.38-.28.3-1.06 1.03-1.06 2.52s1.09 2.92 1.24 3.12c.15.2 2.14 3.27 5.18 4.58.72.31 1.28.5 1.72.64.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.29.18-1.42-.08-.13-.28-.2-.58-.35Z"/></svg>
+            Escribir por WhatsApp <span aria-hidden="true">↗</span>
           </a>
+          <p class="contact-note">Al continuar, se abrirá WhatsApp con un mensaje inicial editable.</p>
+        </div>
+        <div class="contact-details">
+          <div class="contact-detail">
+            <span class="detail-label">Correo</span>
+            <a href="mailto:contacto@kaisof.com">contacto@kaisof.com <span aria-hidden="true">↗</span></a>
+            <a class="secondary-email" href="mailto:antonio.dev@kaisof.com">antonio.dev@kaisof.com <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="contact-detail">
+            <span class="detail-label">Teléfono / WhatsApp</span>
+            <a data-phone href="#contacto">Contacto</a>
+          </div>
+          <div class="contact-detail">
+            <span class="detail-label">Ubicación</span>
+            <p>Andalucía, Valle del Cauca, Colombia</p>
+          </div>
+          <div class="contact-detail">
+            <span class="detail-label">Perfiles</span>
+            <div class="profile-links">
+              <a href="https://www.linkedin.com/in/antonio-g%C3%B3mez-31b970174" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/cesan51" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
+  </main>
 
-    <!-- CTA -->
-    <div class="text-center mt-5">
-      <p class="text-muted mb-4">¿Quieres ver más de nuestro trabajo?</p>
-      <a href="index.html#" class="btn btn-outline-primary px-4">
-        <i class="fas fa-book-open me-2"></i>Ver todos los proyectos
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#inicio" aria-label="Kaisof, volver al inicio">
+        <img src="assets/img/icons/kaizen-dark.webp" alt="Kaisof" width="145" height="35" loading="lazy">
       </a>
+      <p>Software pensado para las necesidades de tu negocio.</p>
+      <span class="copyright">© <span id="current-year"></span> Kaisof</span>
     </div>
-  </div><br><br>
-</section>
+  </footer>
 
-<!-- CSS -->
-<style>
-.projects-section {
-  position: relative;
-}
-
-.project-card {
-  transition: all 0.3s ease;
-  border-radius: 0.5rem;
-}
-
-.hover-scale:hover {
-  transform: scale(1.03);
-}
-
-.project-thumbnail {
-  position: relative;
-  overflow: hidden;
-  height: 200px;
-  background: #f8f9fa; 
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
-}
-
-.project-thumbnail img {
-  max-width: 100%;
-  max-height: 100%;
-  width: auto;
-  height: auto;
-  object-fit: contain;
-  transition: transform 0.5s ease;
-}
-
-.project-overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(26, 115, 232, 0.8);
-  opacity: 0;
-  transition: all 0.3s ease;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.project-card:hover .project-overlay {
-  opacity: 1;
-}
-
-.project-card:hover .project-thumbnail img {
-  transform: scale(1.05);
-}
-
-.project-overlay-content {
-  text-align: center;
-  transform: translateY(20px);
-  transition: all 0.3s ease;
-}
-
-.project-card:hover .project-overlay-content {
-  transform: translateY(0);
-}
-
-.project-description {
-  border-left: 4px solid #1A73E8;
-}
-
-@media (max-width: 768px) {
-  .projects-section {
-    padding: 3rem 0;
-  }
-  
-  .project-thumbnail {
-    height: 180px;
-    padding: 15px;
-  }
-}
-</style>
-
-<!-- JavaScript tooltips -->
-<script>
-  document.addEventListener('DOMContentLoaded', function() {
-    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
-    var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
-      return new bootstrap.Tooltip(tooltipTriggerEl);
-    });
-  });
-</script><!-- Modals -->
-<!-- Modal 1 - Infinity Software -->
-<div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" aria-labelledby="portfolioModal1Label" aria-hidden="true">
-  <div class="modal-dialog modal-xl modal-dialog-centered">
-    <div class="modal-content border-0">
-      <!-- Header del Modal -->
-      <div class="modal-header border-0 position-absolute top-0 end-0 z-3">
-        <button type="button" class="btn-close bg-white p-3 rounded-circle shadow" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      
-      <div class="modal-body p-0">
-        <div class="container-fluid">
-          <div class="row g-0">
-            <!-- Columna de imagen -->
-            <div class="col-lg-6 bg-dark">
-              <div class="project-gallery h-100">
-                <img src="assets/img/projects/Infinity.webp" class="img-fluid h-100 w-100 object-fit-cover" style="background: white;" alt="Capturas del proyecto Infinity Software">
-              </div>
-            </div>
-            
-            <!-- Columna de contenido -->
-            <div class="col-lg-6">
-              <div class="p-4 p-lg-5">
-                <!-- Encabezado -->
-                <div class="d-flex align-items-center mb-4">
-                  <div class="badge bg-primary bg-opacity-10 text-primary fs-6 me-3">PHP Full Stack</div>
-                  <div class="text-muted small">2024 - Presente</div>
-                </div>
-                
-                <h2 class="display-5 fw-bold mb-3" id="portfolioModal1Label">Infinity Software</h2>
-                <p class="lead text-muted mb-4">Soluciones tecnológicas empresariales a la medida</p>
-                
-                <!-- Descripción -->
-                <div class="project-description mb-4">
-                  <h5 class="fw-bold mb-3">Sobre el proyecto</h5>
-                  <p>Desarrollo y mantenimiento de aplicaciones web empresariales para Infinity Software Innovation SAS, incluyendo:</p>
-                  <ul class="mb-4">
-                    <li class="mb-2">Sistemas de gestión interna personalizados</li>
-                    <li class="mb-2">Módulos de gestión de datos</li>
-                    <li class="mb-2">Plataformas de reporting y graficas</li>
-                    <li>Integraciones con APIs de terceros</li>
-                  </ul>
-                </div>
-                
-                <!-- Detalles técnicos -->
-                <div class="project-tech mb-5">
-                  <h5 class="fw-bold mb-3">Tecnologías implementadas</h5>
-                  <div class="d-flex flex-wrap gap-2 mb-3">
-                    <span class="badge bg-primary bg-opacity-10 text-primary">PHP</span>
-                    <span class="badge bg-primary bg-opacity-10 text-primary">Laravel</span>
-                    <span class="badge bg-primary bg-opacity-10 text-primary">JavaScript</span>
-                    <span class="badge bg-primary bg-opacity-10 text-primary">jQuery</span>
-                    <span class="badge bg-primary bg-opacity-10 text-primary">MySQL</span>
-                    <span class="badge bg-primary bg-opacity-10 text-primary">Bootstrap</span>
-                  </div>
-                  <p class="small text-muted">Arquitectura MVC · Desarrollo ágil · CI/CD</p>
-                </div>
-                
-                <!-- Resultados -->
-                <div class="project-results bg-light p-3 rounded-3 mb-4">
-                  <h5 class="fw-bold mb-3">Resultados clave</h5>
-                  <div class="row">
-                    <div class="col-6 mb-3">
-                      <div class="h4 text-primary mb-1">100%</div>
-                      <div class="small text-muted">Disponibilidad</div>
-                    </div>
-                    <div class="col-6 mb-3">
-                      <div class="h4 text-primary mb-1">+7</div>
-                      <div class="small text-muted">Módulos desarrollados</div>
-                    </div>
-                    <div class="col-6">
-                      <div class="h4 text-primary mb-1">40%</div>
-                      <div class="small text-muted">Reducción de procesos manuales</div>
-                    </div>
-                    <div class="col-6">
-                      <div class="h4 text-primary mb-1">99.9%</div>
-                      <div class="small text-muted">Uptime anual</div>
-                    </div>
-                  </div>
-                </div>
-                
-                <!-- Botones -->
-                <div class="d-flex flex-wrap gap-3">
-                  <a href="https://infinitysof.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary px-4 flex-grow-1">
-                    <i class="fas fa-external-link-alt me-2"></i>Visitar sitio
-                  </a>
-                  <button class="btn btn-outline-secondary px-4" data-bs-dismiss="modal">
-                    <i class="fas fa-times me-2"></i>Cerrar
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- Modal 2 - ARSOFT -->
-<div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" aria-labelledby="portfolioModal2Label" aria-hidden="true">
-  <div class="modal-dialog modal-xl modal-dialog-centered">
-    <div class="modal-content border-0">
-      <div class="modal-header border-0 position-absolute top-0 end-0 z-3">
-        <button type="button" class="btn-close bg-white p-3 rounded-circle shadow" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      
-      <div class="modal-body p-0">
-        <div class="container-fluid">
-          <div class="row g-0">
-            <div class="col-lg-6 bg-dark">
-              <img src="assets/img/projects/arsoft.webp" class="img-fluid h-100 w-100 object-fit-cover" style="background: white;" alt="Capturas del proyecto ARSOFT">
-            </div>
-            
-            <div class="col-lg-6">
-              <div class="p-4 p-lg-5">
-                <div class="d-flex align-items-center mb-4">
-                  <div class="badge bg-primary bg-opacity-10 text-primary fs-6 me-3">Sistema Financiero</div>
-                  <div class="text-muted small">2024 - Presente</div>
-                </div>
-                
-                <h2 class="display-5 fw-bold mb-3" id="portfolioModal2Label">ARSOFT</h2>
-                <p class="lead text-muted mb-4">Gestión del régimen subsidiado con control preciso de datos</p>
-                
-                <div class="project-description mb-4">
-                  <h5 class="fw-bold mb-3">Sobre el proyecto</h5>
-                  <p>Aplicativo web desarrollado en Infinity Software para gestionar datos de afiliados al régimen subsidiado en salud, con:</p>
-                  <ul class="mb-4">
-                    <li class="mb-2">Módulos de gestión, analisis y filtrado de datos</li>
-                    <li class="mb-2">Reportes regulatorios personalizables</li>
-                    <li class="mb-2">Integración con sistemas de salud</li>
-                    <li>Dashboard de indicadores clave</li>
-                  </ul>
-                </div>
-                
-                <div class="project-tech mb-5">
-                  <h5 class="fw-bold mb-3">Tecnologías implementadas</h5>
-                  <div class="d-flex flex-wrap gap-2 mb-3">
-                    <span class="badge bg-primary bg-opacity-10 text-primary">PHP</span>
-                    <span class="badge bg-primary bg-opacity-10 text-primary">JavaScript</span>
-                    <span class="badge bg-primary bg-opacity-10 text-primary">jQuery</span>
-                    <span class="badge bg-primary bg-opacity-10 text-primary">MySQL</span>
-                    <span class="badge bg-primary bg-opacity-10 text-primary">Bootstrap</span>
-                  </div>
-                  <p class="small text-muted">Arquitectura cliente-servidor · Reporting avanzado</p>
-                </div>
-                
-                <div class="project-results bg-light p-3 rounded-3 mb-4">
-                  <h5 class="fw-bold mb-3">Impacto generado</h5>
-                  <div class="row">
-                    <div class="col-6 mb-3">
-                      <div class="h4 text-primary mb-1">60%</div>
-                      <div class="small text-muted">Reducción de errores</div>
-                    </div>
-                    <div class="col-6 mb-3">
-                      <div class="h4 text-primary mb-1">+5K</div>
-                      <div class="small text-muted">Registros</div>
-                    </div>
-                    <div class="col-6">
-                      <div class="h4 text-primary mb-1">80%</div>
-                      <div class="small text-muted">Automatización procesos</div>
-                    </div>
-                    <div class="col-6">
-                      <div class="h4 text-primary mb-1">4h → 15min</div>
-                      <div class="small text-muted">Generación de reportes</div>
-                    </div>
-                  </div>
-                </div>
-                
-                <div class="d-flex flex-wrap gap-3">
-                  <a href="https://infinitysof.com/bugalagrande/arsoft/" target="_blank" rel="noopener noreferrer" class="btn btn-primary px-4 flex-grow-1">
-                    <i class="fas fa-external-link-alt me-2"></i>Visitar demo
-                  </a>
-                  <button class="btn btn-outline-secondary px-4" data-bs-dismiss="modal">
-                    <i class="fas fa-times me-2"></i>Cerrar
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- Modal 3 - Postulaciones -->
-<div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" aria-labelledby="portfolioModal3Label" aria-hidden="true">
-  <div class="modal-dialog modal-xl modal-dialog-centered">
-    <div class="modal-content border-0">
-      <div class="modal-header border-0 position-absolute top-0 end-0 z-3">
-        <button type="button" class="btn-close bg-white p-3 rounded-circle shadow" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      
-      <div class="modal-body p-0">
-        <div class="container-fluid">
-          <div class="row g-0">
-            <div class="col-lg-6 bg-dark">
-              <img src="assets/img/projects/postulaciones.webp" class="img-fluid h-100 w-100 object-fit-cover" style="background: white;" alt="Capturas del sistema de Postulaciones">
-            </div>
-            
-            <div class="col-lg-6">
-              <div class="p-4 p-lg-5">
-                <div class="d-flex align-items-center mb-4">
-                  <div class="badge bg-primary bg-opacity-10 text-primary fs-6 me-3">Gobierno Digital</div>
-                  <div class="text-muted small">2024</div>
-                </div>
-                
-                <h2 class="display-5 fw-bold mb-3" id="portfolioModal3Label">Sistema de Postulaciones</h2>
-                <p class="lead text-muted mb-4">Plataforma de gestión para convocatorias públicas</p>
-                
-                <div class="project-description mb-4">
-                  <h5 class="fw-bold mb-3">Sobre el proyecto</h5>
-                  <p>Aplicativo web desarrollado como parte de Infinity Software para la Alcaldía de Riofrío Valle que permite:</p>
-                  <ul class="mb-4">
-                    <li class="mb-2">Publicación centralizada de convocatorias</li>
-                    <li class="mb-2">Postulación digital de ciudadanos</li>
-                    <li class="mb-2">Evaluación y selección automatizada</li>
-                    <li>Notificaciones y seguimiento</li>
-                  </ul>
-                  <p class="small text-muted">Proyecto desarrollado en colaboración con Infinity Software</p>
-                </div>
-                
-                <div class="project-tech mb-5">
-                  <h5 class="fw-bold mb-3">Stack tecnológico</h5>
-                  <div class="d-flex flex-wrap gap-2 mb-3">
-                    <span class="badge bg-primary bg-opacity-10 text-primary">PHP</span>
-                    <span class="badge bg-primary bg-opacity-10 text-primary">JavaScript</span>
-                    <span class="badge bg-primary bg-opacity-10 text-primary">MySQL</span>
-                    <span class="badge bg-primary bg-opacity-10 text-primary">jQuery</span>
-                    <span class="badge bg-primary bg-opacity-10 text-primary">AJAX</span>
-                  </div>
-                  <p class="small text-muted">Validación en tiempo real · Encriptación de datos</p>
-                </div>
-                
-                <div class="project-results bg-light p-3 rounded-3 mb-4">
-                  <h5 class="fw-bold mb-3">Logros obtenidos</h5>
-                  <div class="row">
-                    <div class="col-6 mb-3">
-                      <div class="h4 text-primary mb-1">3x</div>
-                      <div class="small text-muted">Más postulaciones</div>
-                    </div>
-                    <div class="col-6 mb-3">
-                      <div class="h4 text-primary mb-1">75%</div>
-                      <div class="small text-muted">Menos tiempo proceso</div>
-                    </div>
-                    <div class="col-6">
-                      <div class="h4 text-primary mb-1">100%</div>
-                      <div class="small text-muted">Digitalización</div>
-                    </div>
-                    <div class="col-6">
-                      <div class="h4 text-primary mb-1">0</div>
-                      <div class="small text-muted">Reclamos por transparencia</div>
-                    </div>
-                  </div>
-                </div>
-                
-                <div class="d-flex flex-wrap gap-3">
-                  <a href="http://postulacionesriofrio.com/postulaciones/" target="_blank" rel="noopener noreferrer" class="btn btn-primary px-4 flex-grow-1">
-                    <i class="fas fa-external-link-alt me-2"></i>Ver en vivo
-                  </a>
-                  <button class="btn btn-outline-secondary px-4" data-bs-dismiss="modal">
-                    <i class="fas fa-times me-2"></i>Cerrar
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- CSS -->
-<style>
-  .portfolio-modal .modal-content {
-    border-radius: 0.5rem;
-    overflow: hidden;
-  }
-  
-  .portfolio-modal .modal-header {
-    padding: 0;
-  }
-  
-  .portfolio-modal .btn-close {
-    opacity: 1;
-    margin: 1rem;
-  }
-  
-  .portfolio-modal .modal-body {
-    padding: 0;
-  }
-  
-  .project-gallery {
-    position: relative;
-  }
-  
-  .project-tech .badge {
-    padding: 0.5rem 0.75rem;
-    font-weight: 500;
-  }
-  
-  .project-results .col-6 {
-    padding: 0.5rem;
-  }
-
-  @media (max-width: 992px) {
-  .portfolio-modal .modal-content {
-    height: 90vh;
-    overflow-y: auto;
-  }
-  
-  .portfolio-modal .row {
-    flex-direction: column;
-  }
-  
-  .portfolio-modal .col-lg-6 {
-    height: auto !important;
-  }
-}
-</style><!-- Team Section -->
-<section id="team" class="team-section py-6">
-  <div class="container">
-    <div class="section-header text-center mb-5">
-      <span class="text-primary fw-bold d-block mb-2">NUESTRO EQUIPO</span>
-      <h2 class="display-5 fw-bold mb-3">Conoce a los <span class="text-primary">expertos</span> detrás de KAISOF</h2>
-      <p class="lead text-muted mx-auto" style="max-width: 700px;">
-        Profesionales apasionados por la tecnología y el marketing digital, comprometidos con tu éxito
-      </p>
-    </div>
-
-    <div class="row g-4 justify-content-center">
-      <!-- Miembro 1 - Antonio -->
-      <div class="col-lg-6">
-        <div class="team-member card border-0 shadow-sm h-100 overflow-hidden">
-          <div class="row g-0 h-100">
-            <div class="col-md-5">
-              <div class="team-member-img">
-                <img src="assets/img/team/antonio.webp" class="img-fluid h-100 w-100 object-fit-cover" alt="Antonio Gómez - Desarrollador Full Stack">
-                <div class="team-social-overlay">
-                  <div class="d-flex justify-content-center">
-                    <a href="https://github.com/cesan51" target="_blank" rel="noopener noreferrer" class="btn btn-icon btn-light btn-sm rounded-circle mx-1" aria-label="GitHub">
-                      <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://kaisof.com/antonio_dev" target="_blank" rel="noopener noreferrer" class="btn btn-icon btn-light btn-sm rounded-circle mx-1" aria-label="Portafolio">
-                      <i class="fas fa-rocket"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/antonio-g%C3%B3mez-31b970174/" target="_blank" rel="noopener noreferrer" class="btn btn-icon btn-light btn-sm rounded-circle mx-1" aria-label="LinkedIn">
-                      <i class="fab fa-linkedin-in"></i>
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-7">
-              <div class="card-body p-4">
-                <div class="team-member-info">
-                  <h3 class="h4 mb-1">Antonio Gómez</h3>
-                  <p class="text-primary mb-3">Desarrollador Full Stack</p>
-                  <p class="text-muted small mb-4">
-                    Especialista en PHP, Laravel y JavaScript con más de 1 año de experiencia desarrollando soluciones empresariales escalables.
-                  </p>
-                  <div class="team-skills">
-                    <h6 class="small fw-bold text-uppercase mb-3">Habilidades técnicas</h6>
-                    <div class="d-flex flex-wrap gap-2">
-                      <span class="badge bg-primary bg-opacity-10 text-primary">PHP</span>
-                      <span class="badge bg-primary bg-opacity-10 text-primary">Laravel</span>
-                      <span class="badge bg-primary bg-opacity-10 text-primary">JavaScript</span>
-                      <span class="badge bg-primary bg-opacity-10 text-primary">MySQL</span>
-                      <span class="badge bg-primary bg-opacity-10 text-primary">APIs REST</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Miembro 2 - Geraldine -->
-      <div class="col-lg-6">
-        <div class="team-member card border-0 shadow-sm h-100 overflow-hidden">
-          <div class="row g-0 h-100">
-            <div class="col-md-5">
-              <div class="team-member-img">
-                <img src="assets/img/team/geraldine.webp" class="img-fluid h-100 w-100 object-fit-cover" alt="Geraldine Montaño - Especialista en Marketing">
-                <div class="team-social-overlay">
-                  <div class="d-flex justify-content-center">
-                    <a href="index.html#" class="btn btn-icon btn-light btn-sm rounded-circle mx-1" aria-label="Twitter">
-                      <i class="fab fa-twitter"></i>
-                    </a>
-                    <a href="index.html#" class="btn btn-icon btn-light btn-sm rounded-circle mx-1" aria-label="Facebook">
-                      <i class="fab fa-facebook-f"></i>
-                    </a>
-                    <a href="index.html#" class="btn btn-icon btn-light btn-sm rounded-circle mx-1" aria-label="LinkedIn">
-                      <i class="fab fa-linkedin-in"></i>
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-7">
-              <div class="card-body p-4">
-                <div class="team-member-info">
-                  <h3 class="h4 mb-1">Geraldine Montaño</h3>
-                  <p class="text-primary mb-3">Especialista en Marketing Digital</p>
-                  <p class="text-muted small mb-4">
-                    Estratega creativa con enfoque en crecimiento de marcas y generación de leads a través de canales digitales.
-                  </p>
-                  <div class="team-skills">
-                    <h6 class="small fw-bold text-uppercase mb-3">Áreas de expertise</h6>
-                    <div class="d-flex flex-wrap gap-2">
-                      <span class="badge bg-primary bg-opacity-10 text-primary">SEO</span>
-                      <span class="badge bg-primary bg-opacity-10 text-primary">Redes Sociales</span>
-                      <span class="badge bg-primary bg-opacity-10 text-primary">Content Marketing</span>
-                      <span class="badge bg-primary bg-opacity-10 text-primary">Analítica Web</span>
-                      <span class="badge bg-primary bg-opacity-10 text-primary">Branding</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Texto descriptivo -->
-    <div class="team-description bg-white p-4 p-lg-5 rounded-3 shadow-sm mt-5">
-      <div class="row align-items-center">
-        <div class="col-lg-8">
-          <h3 class="h4 mb-3">Nuestra filosofía de trabajo</h3>
-          <p class="mb-0">
-            En KAISOF creemos en la mejora continua (Kaizen) y en el trabajo colaborativo. Nuestro equipo está en constante
-            crecimiento, explorando nuevas tecnologías y estrategias para ofrecer soluciones innovadoras. Combinamos
-            expertise técnico con creatividad para lograr resultados excepcionales para nuestros clientes.
-          </p>
-        </div>
-        <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
-          <a href="index.html#contact" class="btn btn-primary px-4">
-            <i class="fas fa-users me-2"></i>Únete a nuestro equipo
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CSS -->
-<style>
-  .team-section {
-    background-color: #f8fafc;
-    position: relative;
-  }
-  
-  .team-member {
-    transition: all 0.3s ease;
-    border-radius: 0.5rem;
-    overflow: hidden;
-  }
-  
-  .team-member:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.1) !important;
-  }
-  
-  .team-member-img {
-    position: relative;
-    height: 100%;
-  }
-  
-  .team-social-overlay {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    padding: 1rem;
-    background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
-    opacity: 0;
-    transition: all 0.3s ease;
-  }
-  
-  .team-member:hover .team-social-overlay {
-    opacity: 1;
-  }
-  
-  .team-description {
-    border-left: 4px solid #1A73E8;
-  }
-  
-  .team-skills .badge {
-    font-weight: 500;
-    padding: 0.35rem 0.65rem;
-  }
-  
-  @media (max-width: 767.98px) {
-    .team-member-img {
-      height: 250px;
-    }
-  }
-</style><!-- Contact Section -->
-<section id="contact" class="contact-section bg-light">
-  <div class="container">
-    <div class="section-header text-center mb-5">
-      <span class="text-primary fw-bold d-block mb-2">CONTÁCTANOS</span>
-      <h2 class="display-5 fw-bold mb-3">Hablemos sobre <span class="text-primary">tu proyecto</span></h2>
-      <p class="lead text-muted mx-auto" style="max-width: 700px;">
-        Cuéntanos tu idea y te ayudaremos a convertirla en una solución digital efectiva
-      </p>
-    </div>
-
-    <div class="row g-4">
-      <!-- Mapa -->
-      <div class="col-lg-6">
-        <div class="map-container rounded-3 overflow-hidden shadow-sm">
-          <iframe 
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.2020223944155!2d-76.16103782521155!3d4.180651495793157!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e39c95cd35ee94f%3A0x11c2b2d7810cef85!2sCra.%203%20%23%2024-37%2C%20Andaluc%C3%ADa%2C%20Valle%20del%20Cauca!5e0!3m2!1ses-419!2sco!4v1742251829149!5m2!1ses-419!2sco" 
-            width="100%" 
-            height="400" 
-            style="border:0;" 
-            allowfullscreen="" 
-            loading="lazy" 
-            referrerpolicy="no-referrer-when-downgrade"
-            aria-label="Ubicación de KAISOF en Google Maps">
-          </iframe>
-          <div class="map-overlay">
-            <a href="https://goo.gl/maps/ABC123" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
-              <i class="fas fa-directions me-2"></i>Cómo llegar
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Formulario 
-      <div class="col-lg-6">
-        <div class="contact-form bg-white p-4 p-lg-5 rounded-3 shadow-sm">
-          <form action="send-email" method="POST" class="needs-validation" novalidate>
-            <input type="hidden" name="_token" value="TEMgO4cBaUPFK3qdV6Gh2wQ23TwOlQaDBnlEPnLB" autocomplete="off">            <div class="row g-3">
-              <div class="col-md-6">
-                <div class="form-floating">
-                  <input 
-                    type="text" 
-                    name="name" 
-                    class="form-control" 
-                    id="name" 
-                    placeholder="Nombre"
-                    required
-                    minlength="2">
-                  <label for="name">Nombre completo</label>
-                  <div class="invalid-feedback">
-                    Por favor ingresa tu nombre
-                  </div>
-                </div>
-              </div>
-              
-              <div class="col-md-6">
-                <div class="form-floating">
-                  <input 
-                    type="email" 
-                    name="email" 
-                    class="form-control" 
-                    id="email" 
-                    placeholder="Correo electrónico"
-                    required>
-                  <label for="email">Correo electrónico</label>
-                  <div class="invalid-feedback">
-                    Por favor ingresa un correo válido
-                  </div>
-                </div>
-              </div>
-              
-              <div class="col-12">
-                <div class="form-floating">
-                  <input 
-                    type="text" 
-                    name="subject" 
-                    class="form-control" 
-                    id="subject" 
-                    placeholder="Asunto"
-                    required>
-                  <label for="subject">Asunto</label>
-                  <div class="invalid-feedback">
-                    Por favor indica el asunto
-                  </div>
-                </div>
-              </div>
-              
-              <div class="col-12">
-                <div class="form-floating">
-                  <textarea 
-                    name="message" 
-                    class="form-control" 
-                    id="message" 
-                    style="height: 150px" 
-                    placeholder="Mensaje"
-                    required></textarea>
-                  <label for="message">Mensaje</label>
-                  <div class="invalid-feedback">
-                    Por favor escribe tu mensaje
-                  </div>
-                </div>
-              </div>
-              
-              <div class="col-12">
-                <div class="form-check">
-                  <input 
-                    class="form-check-input" 
-                    type="checkbox" 
-                    id="privacy" 
-                    required>
-                  <label class="form-check-label small text-muted" for="privacy">
-                    Acepto la <a href="index.html#" data-bs-toggle="modal" data-bs-target="#privacyModal">política de privacidad</a>
-                  </label>
-                </div>
-              </div>
-              
-              <div class="col-12 text-center">
-                <button type="submit" class="btn btn-primary btn-lg px-4 py-3">
-                  <i class="fas fa-paper-plane me-2"></i>Enviar mensaje
-                </button>
-              </div>
-            </div>
-          </form>
-        </div>
-      </div>
-    </div>  -->
-
-    <!-- Info de contacto -->
-    <div class="contact-info mt-5">
-      <div class="row g-4 justify-content-center">
-        <div class="col-lg-4 col-md-6">
-          <div class="info-card bg-white p-4 rounded-3 shadow-sm text-center h-100">
-            <div class="icon-box bg-primary bg-opacity-10 text-primary mx-auto mb-3">
-              <i class="fas fa-map-marker-alt fa-2x"></i>
-            </div>
-            <h5 class="h6 fw-bold mb-3">Ubicación</h5>
-            <address class="text-muted">
-              Kra 3 # 24-37<br>
-              Andalucía, Valle del Cauca<br>
-              Colombia
-            </address>
-            <a href="https://goo.gl/maps/ABC123" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary mt-2">
-              <i class="fas fa-directions me-2"></i>Ver en mapa
-            </a>
-          </div>
-        </div>
-        
-        <div class="col-lg-4 col-md-6">
-          <div class="info-card bg-white p-4 rounded-3 shadow-sm text-center h-100">
-            <div class="icon-box bg-primary bg-opacity-10 text-primary mx-auto mb-3">
-              <i class="fas fa-envelope fa-2x"></i>
-            </div>
-            <h5 class="h6 fw-bold mb-3">Correo electrónico</h5>
-            <script>
-              document.write(`
-                <p class="text-muted mb-1">contacto${'@'}kaisof.com</p>
-                <p class="text-muted">antonio.dev${'@'}kaisof.com</p>
-              `);
-            </script>
-            <a href="index.html#contact" class="btn btn-sm btn-outline-primary mt-2">
-              <i class="fas fa-envelope me-2"></i>Enviar email
-            </a>
-          </div>
-        </div>
-        
-        <div class="col-lg-4 col-md-6">
-          <div class="info-card bg-white p-4 rounded-3 shadow-sm text-center h-100">
-            <div class="icon-box bg-primary bg-opacity-10 text-primary mx-auto mb-3">
-              <i class="fas fa-phone-alt fa-2x"></i>
-            </div>
-            <h5 class="h6 fw-bold mb-3">Teléfono / WhatsApp</h5>
-            <p class="text-muted mb-1">+57 322 382 3977</p>
-            <p class="text-muted">Horario: 9am - 6pm (L-V)</p>
-            <a href="https://wa.me/573223823977" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary mt-2">
-              <i class="fab fa-whatsapp me-2"></i>Chat WhatsApp
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Modal de Privacidad -->
-<div class="modal fade" id="privacyModal" tabindex="-1" aria-labelledby="privacyModalLabel" aria-hidden="true">
-  <div class="modal-dialog modal-lg">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title" id="privacyModalLabel">Política de Privacidad</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div class="modal-body">
-        <!-- Contenido de la política de privacidad -->
-        <p>En KAISOF respetamos tu privacidad. La información que nos proporciones será utilizada únicamente para responder a tu consulta y no será compartida con terceros.</p>
-        <p>Tus datos personales serán tratados de acuerdo con la Ley 1581 de 2012 de Protección de Datos Personales de Colombia.</p>
-        <p>Puedes ejercer tus derechos de acceso, rectificación, cancelación y oposición enviando un correo a contacto@kaisof.com</p>
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Entendido</button>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- CSS -->
-<style>
-  .contact-section {
-    padding: 5rem 0;
-  }
-  
-  .map-container {
-    position: relative;
-    height: 100%;
-  }
-  
-  .map-overlay {
-    position: absolute;
-    top: 1rem;
-    right: 1rem;
-  }
-  
-  .contact-form .form-floating label {
-    padding: 1.5rem 1.25rem;
-  }
-  
-  .info-card {
-    transition: all 0.3s ease;
-  }
-  
-  .info-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1) !important;
-  }
-  
-  .icon-box {
-    width: 60px;
-    height: 60px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-  }
-  
-  @media (max-width: 991.98px) {
-    .contact-section {
-      padding: 3rem 0;
-    }
-    
-    .map-container {
-      height: 300px;
-      margin-bottom: 2rem;
-    }
-  }
-</style>
-
-<!-- Validación del formulario -->
-<script>
-  document.addEventListener('DOMContentLoaded', function() {
-    // Ejemplo de validación del formulario
-    var forms = document.querySelectorAll('.needs-validation');
-    
-    Array.prototype.slice.call(forms).forEach(function(form) {
-      form.addEventListener('submit', function(event) {
-        if (!form.checkValidity()) {
-          event.preventDefault();
-          event.stopPropagation();
-        }
-        
-        form.classList.add('was-validated');
-      }, false);
-    });
-  });
-</script><!-- Footer -->
-<footer class="footer bg-dark pt-5 pb-4">
-  <div class="container">
-    <div class="row g-4">
-      <!-- Columna 1: Logo y descripción -->
-      <div class="col-lg-4 mb-4">
-        <div class="footer-brand mb-3">
-          <!--<img src="assets/img/icons/kaizen_ico.png" alt="KAISOF Logo" width="180" class="mb-3"> -->
-        </div>
-        <p class="text-white-50 small"> 
-          Transformamos ideas en soluciones digitales. Especializados en desarrollo web, aplicaciones móviles y marketing digital para PYMEs.
-        </p>
-        <div class="social-links mt-4">
-          <a href="https://www.linkedin.com/in/antonio-gómez-31b970174" class="btn btn-icon btn-outline-light btn-sm rounded-circle me-2" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
-            <i class="fab fa-linkedin-in"></i>
-          </a>
-          <a href="https://github.com/cesan51" class="btn btn-icon btn-outline-light btn-sm rounded-circle me-2" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="https://wa.me/573223823977" class="btn btn-icon btn-outline-light btn-sm rounded-circle me-2" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
-            <i class="fab fa-whatsapp"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- Columna 2: Enlaces rápidos -->
-      <div class="col-lg-2 col-md-4 mb-4">
-        <h5 class="text-white mb-4">Enlaces</h5>
-        <ul class="list-unstyled">
-          <li class="mb-2"><a href="index.html#hero" class="text-white-50 text-decoration-none">Inicio</a></li> 
-          <li class="mb-2"><a href="index.html#about" class="text-white-50 text-decoration-none">Nosotros</a></li>
-          <li class="mb-2"><a href="index.html#services" class="text-white-50 text-decoration-none">Servicios</a></li>
-          <li class="mb-2"><a href="index.html#projects" class="text-white-50 text-decoration-none">Proyectos</a></li>
-          <li class="mb-2"><a href="index.html#team" class="text-white-50 text-decoration-none">Equipo</a></li>
-          <li><a href="index.html#contact" class="text-white-50 text-decoration-none">Contacto</a></li>
-        </ul>
-      </div>
-
-      <!-- Columna 3: Servicios -->
-      <div class="col-lg-3 col-md-4 mb-4">
-        <h5 class="text-white mb-4">Servicios</h5>
-        <ul class="list-unstyled">
-          <li class="mb-2"><a href="index.html#" class="text-white-50 text-decoration-none">Desarrollo Web</a></li>
-          <li class="mb-2"><a href="index.html#" class="text-white-50 text-decoration-none">Aplicaciones Móviles</a></li>
-          <li class="mb-2"><a href="index.html#" class="text-white-50 text-decoration-none">Diseño UI/UX</a></li>
-          <li class="mb-2"><a href="index.html#" class="text-white-50 text-decoration-none">Marketing Digital</a></li>
-          <li class="mb-2"><a href="index.html#" class="text-white-50 text-decoration-none">Hosting y Dominios</a></li>
-          <li><a href="index.html#" class="text-white-50 text-decoration-none">Consultoría TI</a></li>
-        </ul>
-
-        <div class="mb-2" style="color: rgba(255,255,255,.5)!important;">
-        Icono <a href="https://www.freepik.com" target="_blank" rel="noopener noreferrer">Freepik</a>
-        </div>
-      </div>
-
-      <!-- Columna 4: Contacto -->
-      <div class="col-lg-3 col-md-4 mb-4">
-        <h5 class="text-white mb-4">Contacto</h5>
-        <ul class="list-unstyled text-white-50"> <!-- Cambiado a text-white-50 -->
-          <li class="mb-3 d-flex">
-            <i class="fas fa-map-marker-alt text-primary mt-1 me-3"></i>
-            <span>Kra 3 # 24-37, Andalucía, Valle, Colombia</span>
-          </li>
-          <li class="mb-3 d-flex">
-            <i class="fas fa-envelope text-primary mt-1 me-3"></i>
-            <a class="text-white-50 text-decoration-none">            
-              <script>
-              document.write(`
-                contacto${'@'}kaisof.com
-              `);
-            </script></a>
-          </li>
-          <li class="d-flex">
-            <i class="fas fa-phone-alt text-primary mt-1 me-3"></i>
-            <a href="tel:+573223823977" class="text-white-50 text-decoration-none">+57 322 382 3977</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-
-    <hr class="my-4 bg-secondary">
-
-    <!-- Fila inferior -->
-    <div class="row">
-      <div class="col-md-6 text-center text-md-start">
-        <p class="small text-white-50 mb-0">© <span id="current-year"></span> <strong class="text-white">KAISOF</strong>. Todos los derechos reservados.</p>
-      </div>
-      <div class="col-md-6 text-center text-md-end">
-        <p class="small text-white-50 mb-0">
-          Desarrollado por <a href="https://www.linkedin.com/in/antonio-gómez-31b970174" class="text-primary text-decoration-none" target="_blank" rel="noopener noreferrer">Antonio Gómez</a>
-        </p>
-      </div>
-    </div>
-  </div>
-
-  <!-- Botón flotante para volver arriba -->
-  <a href="index.html#" class="btn btn-primary btn-back-to-top" aria-label="Volver arriba">
-    <i class="fas fa-arrow-up"></i>
+  <a class="whatsapp-float" data-whatsapp href="#contacto" target="_blank" rel="noopener noreferrer" aria-label="Contactar a Kaisof por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.83 11.83 0 0 0 12.1 0C5.55 0 .22 5.33.22 11.88c0 2.1.55 4.15 1.6 5.96L.12 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.23-6.15-3.47-8.44ZM12.1 21.78h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.92-9.92a9.85 9.85 0 0 1 7.02 2.91 9.86 9.86 0 0 1 2.9 7.02c0 5.47-4.45 9.92-9.93 9.92Zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.96 1.17-.18.2-.35.22-.65.07-.3-.15-1.26-.47-2.4-1.48-.89-.79-1.49-1.77-1.67-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.68-1.64-.93-2.24-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.53.07-.81.38-.28.3-1.06 1.03-1.06 2.52s1.09 2.92 1.24 3.12c.15.2 2.14 3.27 5.18 4.58.72.31 1.28.5 1.72.64.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.29.18-1.42-.08-.13-.28-.2-.58-.35Z"/></svg>
   </a>
-</footer>
-
-
-
-    <!-- Scripts con carga diferida -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" defer></script>
-    
-    <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        
-        AOS.init({
-          duration: 800,
-          easing: 'ease-in-out-quad',
-          once: true,
-          mirror: false,
-          disable: window.innerWidth < 768
-        });
-
-        // Precarga de imágenes
-        const imagesToPreload = [
-          'assets/img/projects/Infinity.webp',
-          'assets/img/projects/arsoft.webp',
-          'assets/img/projects/postulaciones.webp',
-          'assets/img/team/antonio.webp',
-          'assets/img/team/geraldine.webp'
-        ];
-        
-        imagesToPreload.forEach(img => {
-          const image = new Image();
-          image.src = img;
-        });
-      });
-    </script>
-
-    
 </body>
 </html>
