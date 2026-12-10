@@ -62,6 +62,11 @@ const navigableSections = sectionLinks
 
 const updateScrollState = () => {
   const activationPoint = window.innerHeight * 0.38;
+  const scrollDistance = document.documentElement.scrollHeight - window.innerHeight;
+  const scrollProgress = scrollDistance > 0
+    ? Math.min(window.scrollY / scrollDistance, 1)
+    : 0;
+  document.querySelector(".site-header")?.style.setProperty("--scroll-progress", scrollProgress);
 
   if (!prefersReducedMotion) {
     revealSections.forEach((section) => {

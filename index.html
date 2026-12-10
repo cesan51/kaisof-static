@@ -93,7 +93,37 @@
             <p class="eyebrow eyebrow-dark">Qué puedo desarrollar</p>
             <h2 id="solutions-title">Una solución para cada desafío.</h2>
           </div>
-          <p>El alcance y la plataforma se definen según el problema, las personas que usarán el sistema y los objetivos del negocio.</p>
+          <div class="section-heading-aside">
+            <p>El alcance y la plataforma se definen según el problema, las personas que usarán el sistema y los objetivos del negocio.</p>
+            <figure class="platform-visual">
+              <svg viewBox="0 0 360 94" role="img" aria-labelledby="platform-diagram-title">
+                <title id="platform-diagram-title">Una solución conectada entre web, móvil y escritorio</title>
+                <path class="platform-connection" d="M75 35h210" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 6"/>
+                <g class="platform-node">
+                  <rect x="28" y="12" width="94" height="46" rx="8" fill="#fff" stroke="#dce4eb"/>
+                  <rect x="58" y="22" width="34" height="22" rx="2" fill="none" stroke="#1a73e8" stroke-width="1.7"/>
+                  <path d="M68 49h14m-7-5v5" fill="none" stroke="#1a73e8" stroke-width="1.7" stroke-linecap="round"/>
+                  <circle cx="75" cy="35" r="3" fill="#69bce7"/>
+                  <text x="75" y="82" text-anchor="middle" fill="#526174" font-size="11" font-family="system-ui, sans-serif">Web</text>
+                </g>
+                <g class="platform-node">
+                  <rect x="133" y="12" width="94" height="46" rx="8" fill="#fff" stroke="#dce4eb"/>
+                  <rect x="171" y="19" width="18" height="32" rx="4" fill="none" stroke="#7956cf" stroke-width="1.7"/>
+                  <path d="M177 24h6m-5 22h4" fill="none" stroke="#7956cf" stroke-width="1.5" stroke-linecap="round"/>
+                  <circle cx="180" cy="35" r="3" fill="#69bce7"/>
+                  <text x="180" y="82" text-anchor="middle" fill="#526174" font-size="11" font-family="system-ui, sans-serif">Móvil</text>
+                </g>
+                <g class="platform-node">
+                  <rect x="238" y="12" width="94" height="46" rx="8" fill="#fff" stroke="#dce4eb"/>
+                  <rect x="270" y="20" width="30" height="22" rx="2" fill="none" stroke="#c43a91" stroke-width="1.7"/>
+                  <path d="M265 48h40m-20-6v6" fill="none" stroke="#c43a91" stroke-width="1.7" stroke-linecap="round"/>
+                  <circle cx="285" cy="35" r="3" fill="#69bce7"/>
+                  <text x="285" y="82" text-anchor="middle" fill="#526174" font-size="11" font-family="system-ui, sans-serif">Escritorio</text>
+                </g>
+              </svg>
+              <figcaption>La plataforma sigue a la necesidad.</figcaption>
+            </figure>
+          </div>
         </div>
         <div class="solution-grid">
           <article class="solution-card">
@@ -244,12 +274,16 @@
             <p>Desarrollo y soporte de soluciones empresariales personalizadas.</p>
             <details class="expand-details">
               <summary>Ver detalles del proyecto</summary>
-              <p>Sistemas de gestión interna, módulos para administración de datos, reportes e integraciones con servicios de terceros.</p>
+              <dl class="project-facts">
+                <div><dt>Necesidad</dt><dd>Apoyar la gestión y administración de información en operaciones empresariales.</dd></div>
+                <div><dt>Enfoque</dt><dd>Soluciones empresariales personalizadas, con sistemas de gestión interna.</dd></div>
+                <div><dt>Alcance descrito</dt><dd>Módulos de administración de datos, reportes e integraciones con servicios de terceros.</dd></div>
+              </dl>
             </details>
           </article>
           <article class="project-card">
-            <a class="project-image" href="https://infinitysof.com/bugalagrande/arsoft/" target="_blank" rel="noopener noreferrer" aria-label="Visitar ARSOFT (abre en una pestaña nueva)">
-              <img src="assets/img/projects/arsoft.webp" alt="Interfaz del sistema ARSOFT" width="640" height="400" loading="lazy">
+            <a class="project-image project-image-arsoft" href="https://infinitysof.com/bugalagrande/arsoft/" target="_blank" rel="noopener noreferrer" aria-label="Visitar ARSOFT (abre en una pestaña nueva)">
+              <img src="assets/img/projects/arsoft.webp" alt="Imagen completa del sistema ARSOFT" width="547" height="550" loading="lazy">
               <span class="project-arrow" aria-hidden="true">↗</span>
             </a>
             <div class="project-meta"><span>Gestión de información</span><span>02 / 03</span></div>
@@ -257,7 +291,11 @@
             <p>Aplicación web para administrar información y apoyar procesos de gestión.</p>
             <details class="expand-details">
               <summary>Ver detalles del proyecto</summary>
-              <p>Incluye herramientas de administración, análisis y filtrado de datos, reportes y un panel de indicadores para apoyar el seguimiento de la información.</p>
+              <dl class="project-facts">
+                <div><dt>Necesidad</dt><dd>Administrar información y apoyar procesos de gestión.</dd></div>
+                <div><dt>Plataforma</dt><dd>Aplicación web.</dd></div>
+                <div><dt>Alcance descrito</dt><dd>Herramientas de administración, análisis y filtrado de datos, reportes y un panel de indicadores.</dd></div>
+              </dl>
             </details>
           </article>
           <article class="project-card">
@@ -270,7 +308,11 @@
             <p>Plataforma digital para la gestión de postulaciones a programas sociales.</p>
             <details class="expand-details">
               <summary>Ver detalles del proyecto</summary>
-              <p>Una plataforma web para publicar y gestionar postulaciones a programas sociales de forma digital.</p>
+              <dl class="project-facts">
+                <div><dt>Necesidad</dt><dd>Facilitar la publicación y gestión de postulaciones a programas sociales.</dd></div>
+                <div><dt>Plataforma</dt><dd>Plataforma web.</dd></div>
+                <div><dt>Alcance descrito</dt><dd>Proceso de postulaciones disponible de forma digital.</dd></div>
+              </dl>
             </details>
           </article>
         </div>
@@ -382,7 +424,7 @@
         <img src="assets/img/icons/kaizen-dark.webp" alt="Kaisof" width="145" height="35" loading="lazy">
       </a>
       <p>Software pensado para las necesidades de tu negocio.</p>
-      <span class="copyright">© <span id="current-year"></span> Kaisof</span>
+      <span class="copyright">© 2025 Kaisof</span>
     </div>
   </footer>
 
