@@ -208,7 +208,7 @@
 
 .profile-copy h2 {
   margin: 0;
-  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-size: clamp(2rem, 4vw, 3.2rem);
   font-weight: 560;
   letter-spacing: -0.065em;
   line-height: 1.1;
@@ -267,7 +267,7 @@
 
 .product-copy h3 {
   margin: 0;
-  font-size: clamp(2rem, 4vw, 3.3rem);
+  font-size: clamp(1.7rem, 3.3vw, 2.65rem);
   font-weight: 570;
   letter-spacing: -0.06em;
   line-height: 1.1;
@@ -755,7 +755,7 @@ button:focus-visible {
 .hero h1 {
   max-width: 850px;
   margin: 0;
-  font-size: clamp(3rem, 7.7vw, 6.7rem);
+  font-size: clamp(2.5rem, 6.2vw, 5.4rem);
   font-weight: 560;
   letter-spacing: -0.072em;
   line-height: 1.04;
@@ -919,7 +919,7 @@ button:focus-visible {
 
 .statement {
   margin: 0;
-  font-size: clamp(2.2rem, 5vw, 4.3rem);
+  font-size: clamp(1.9rem, 4vw, 3.4rem);
   font-weight: 550;
   letter-spacing: -0.06em;
   line-height: 1.15;
@@ -956,7 +956,7 @@ button:focus-visible {
 .approach h2,
 .contact h2 {
   margin: 0;
-  font-size: clamp(2.1rem, 4.4vw, 3.6rem);
+  font-size: clamp(1.8rem, 3.6vw, 2.85rem);
   font-weight: 560;
   letter-spacing: -0.06em;
   line-height: 1.15;
@@ -1177,7 +1177,7 @@ button:focus-visible {
   position: relative;
   display: grid;
   grid-template: minmax(0, 1fr) / minmax(0, 1fr);
-  height: clamp(190px, 23vw, 270px);
+  height: clamp(175px, 20vw, 235px);
   place-items: center;
   overflow: hidden;
   background: #e9edef;
@@ -1191,12 +1191,9 @@ button:focus-visible {
   transition: transform 350ms ease;
 }
 
-.project-image-arsoft img {
-  width: auto;
-  height: 90%;
-  max-width: 100%;
-  object-fit: contain;
-  object-position: center;
+.project-grid .project-image img {
+  width: 66%;
+  height: 64%;
   padding: 0;
 }
 
@@ -1589,7 +1586,7 @@ button:focus-visible {
   }
 
   .hero h1 {
-    font-size: clamp(2.7rem, 13vw, 4.3rem);
+    font-size: clamp(2.25rem, 10.5vw, 3.5rem);
   }
 
   .hero-copy {
@@ -1639,13 +1636,13 @@ button:focus-visible {
   }
 
   .statement {
-    font-size: clamp(2.05rem, 10vw, 3rem);
+    font-size: clamp(1.8rem, 8.5vw, 2.4rem);
   }
 
   .section-heading h2,
   .approach h2,
   .contact h2 {
-    font-size: clamp(2rem, 9vw, 2.9rem);
+    font-size: clamp(1.75rem, 7.5vw, 2.3rem);
   }
 
   .solution-grid {
@@ -1710,7 +1707,7 @@ button:focus-visible {
   }
 
   .project-image {
-    height: 240px;
+    height: 210px;
   }
 
   .footer-inner {
