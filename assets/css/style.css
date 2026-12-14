@@ -1178,6 +1178,7 @@ button:focus-visible {
   display: grid;
   grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   height: clamp(175px, 20vw, 235px);
+  margin: 0;
   place-items: center;
   overflow: hidden;
   background: #e9edef;
@@ -1195,6 +1196,16 @@ button:focus-visible {
   width: 66%;
   height: 64%;
   padding: 0;
+}
+
+.project-grid .project-image-brand img {
+  width: 38%;
+  height: 72%;
+}
+
+.project-grid .project-image-logo img {
+  width: 90px;
+  height: 90px;
 }
 
 .project-image:hover img {
@@ -1554,6 +1565,7 @@ button:focus-visible {
   .project-card:last-child {
     grid-column: 1 / -1;
     max-width: calc(50% - 0.75rem);
+    justify-self: center;
   }
 
   .contact-layout {
@@ -1704,6 +1716,7 @@ button:focus-visible {
   .project-card:last-child {
     grid-column: auto;
     max-width: none;
+    justify-self: stretch;
   }
 
   .project-image {
